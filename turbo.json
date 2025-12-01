@@ -20,6 +20,11 @@
         "^lint-staged"
       ]
     },
+    "typecheck": {
+      "dependsOn": [
+        "^typecheck"
+      ]
+    },
     "lint": {
       "dependsOn": [
         "^lint"
